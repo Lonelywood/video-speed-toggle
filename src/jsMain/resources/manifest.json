@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "version": "2026.01",
+  "name": "Video Speed Toggle",
+  "description": "A web extension to toggle custom video playback speed.",
+  "homepage_url": "https://github.com/lonelywood/video-speed-toggle"
+}
